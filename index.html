@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ru">
-<head><meta name="robots" content="noindex,nofollow"><style>.s-preview{margin:0;padding:7px 18px;text-align:center;background:#26354b;color:white;font:600 13px system-ui}.s-widget .s-total{display:none}@media(max-width:760px){.s-prod .s-hero__photo{display:block;margin:1rem 0}.s-prod .s-hero__photo img{aspect-ratio:16/9;width:100%;object-fit:cover}.s-prod .s-hero__photo figcaption{font-size:.8rem}}</style>
+<head><meta name="robots" content="noindex,nofollow"><style>.s-preview{margin:0;padding:7px 18px;text-align:center;background:#26354b;color:white;font:600 13px system-ui}@media(max-width:760px){.s-prod .s-hero__photo{display:block;margin:1rem 0}.s-prod .s-hero__photo img{aspect-ratio:16/9;width:100%;object-fit:cover}.s-prod .s-hero__photo figcaption{font-size:.8rem}}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Мебелькоff · Кухни и мебель на заказ</title>
@@ -33,7 +33,7 @@
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Мебелькоff</a>
   <div class="s-bar__right">
     <a class="s-bar__tel" href="tel:+79098200070">+79098200070</a>
-    <a class="s-btn s-btn--sm" href="#widget">Рассчитать стоимость</a>
+    <a class="s-btn s-btn--sm" href="#widget">Рассчитать кухню</a>
   </div>
 </header>
 <p class="s-preview">Демонстрационный сайт для согласования</p><main>
@@ -46,15 +46,14 @@
       
       <figure class="s-hero__photo"><img class="" src="assets/kitchen-full.webp" alt="Иллюстрация кухни" loading="lazy" decoding="async"><figcaption>Иллюстрация для демо</figcaption></figure>
     </div>
-    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-min="0" data-min-note="минимальный заказ" data-per="{}" data-message="Здравствуйте! Хочу узнать стоимость мебели. Параметры: {выбор}. Что ещё нужно для расчёта?" onsubmit="return false">
-      <h2 class="s-widget__title">Рассчитать стоимость</h2>
-      <div class="s-range"><label for="f-length"><span>Длина стены</span><b><output data-s-out="length">3</output> м</b></label>
-      <input id="f-length" type="range" name="length" min="1.5" max="7" step="0.1" value="3" data-price="0" data-label="Длина стены" data-unit="м"></div>
-      <fieldset><legend>Планировка</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="layout" value="0" data-label="Прямая" data-price="0" checked><span>Прямая</span></label><label class="s-chip"><input type="radio" name="layout" value="1" data-label="Угловая" data-price="0"><span>Угловая</span></label><label class="s-chip"><input type="radio" name="layout" value="2" data-label="Уточнить" data-price="0"><span>Уточнить</span></label></div></fieldset>
-      <fieldset><legend>Фасады</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="facade" value="0" data-label="Плёнка ПВХ" data-price="0" checked><span>Плёнка ПВХ</span></label><label class="s-chip"><input type="radio" name="facade" value="1" data-label="Крашеный фасад" data-price="0"><span>Крашеный фасад</span></label><label class="s-chip"><input type="radio" name="facade" value="2" data-label="Уточнить" data-price="0"><span>Уточнить</span></label></div></fieldset>
-      <fieldset><legend>Столешница для кухни</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="worktop" value="0" data-label="Нужна помощь с выбором" data-price="0" checked><span>Нужна помощь с выбором</span></label><label class="s-chip"><input type="radio" name="worktop" value="1" data-label="Уже есть предпочтения" data-price="0"><span>Уже есть предпочтения</span></label><label class="s-chip"><input type="radio" name="worktop" value="2" data-label="Не требуется" data-price="0"><span>Не требуется</span></label></div></fieldset>
-      <p class="s-total"><span>Предварительно</span><b data-s-total>–</b></p>
-      <div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-per="{&quot;facade&quot;:&quot;length&quot;,&quot;worktop&quot;:&quot;length&quot;}" data-message="Здравствуйте! Хочу уточнить стоимость кухни. Параметры: {выбор}. В демо пример расчёта: {итого}. Подскажите, сколько будет стоить мой проект?" onsubmit="return false"><h2 class="s-widget__title">Калькулятор стоимости кухни</h2>
+<div class="s-range"><label for="f-length"><span>Длина кухонного гарнитура</span><b><output data-s-out="length">3</output> м</b></label><input id="f-length" type="range" name="length" min="1.5" max="7" step="0.1" value="3" data-price="35000" data-label="длина гарнитура" data-unit="м"></div>
+<fieldset><legend>Планировка</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="layout" value="0" checked data-label="Прямая кухня" data-price="0"><span>Прямая кухня</span></label><label class="s-chip"><input type="radio" name="layout" value="1" data-label="Угловая кухня" data-price="18000"><span>Угловая кухня</span></label><label class="s-chip"><input type="radio" name="layout" value="2" data-label="П-образная кухня" data-price="32000"><span>П-образная кухня</span></label></div></fieldset>
+<fieldset><legend>Фасады</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="facade" value="0" checked data-label="Плёнка ПВХ" data-price="7000"><span>Плёнка ПВХ</span></label><label class="s-chip"><input type="radio" name="facade" value="1" data-label="Крашеные фасады" data-price="14500"><span>Крашеные фасады</span></label><label class="s-chip"><input type="radio" name="facade" value="2" data-label="Подбор с дизайнером" data-price="7000"><span>Подбор с дизайнером</span></label></div></fieldset>
+<fieldset><legend>Столешница</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="worktop" value="0" checked data-label="Ламинат" data-price="4000"><span>Ламинат</span></label><label class="s-chip"><input type="radio" name="worktop" value="1" data-label="Искусственный камень" data-price="14000"><span>Искусственный камень</span></label><label class="s-chip"><input type="radio" name="worktop" value="2" data-label="Кварц" data-price="19500"><span>Кварц</span></label></div></fieldset>
+<fieldset><legend>Комплектация</legend><div class="s-chips"><label class="s-chip"><input type="radio" name="fittings" value="0" checked data-label="Базовая" data-price="0"><span>Базовая</span></label><label class="s-chip"><input type="radio" name="fittings" value="1" data-label="Доводчики и выдвижные ящики" data-price="22000"><span>Доводчики и выдвижные ящики</span></label><label class="s-chip"><input type="radio" name="fittings" value="2" data-label="Доводчики, ящики и подсветка" data-price="34000"><span>Доводчики, ящики и подсветка</span></label></div></fieldset>
+<p class="s-total"><span>Пример расчёта</span><b data-s-total>–</b></p><p class="s-note" id="estimate-note">Цены приведены для примера. Стоимость Вашей кухни салон уточнит по проекту.</p>
+<div class="s-bubble" aria-live="polite"><span class="s-bubble__label">Ваше сообщение</span><p data-s-bubble></p></div>
       <div class="s-send">
         <a class="s-btn s-btn--wide" href="mailto:mebelkoff89@mail.ru" data-email-request>Отправить запрос по почте</a>
         
@@ -118,7 +117,7 @@
         <div><dt>Телефон</dt><dd><a href="tel:+79098200070">+79098200070</a></dd></div>
       </dl>
       <div class="s-contacts__actions">
-        <a class="s-btn" href="#widget">Рассчитать стоимость</a>
+        <a class="s-btn" href="#widget">Рассчитать кухню</a>
         <a class="s-btn s-btn--ghost" data-s-msg="whatsapp" href="#">WhatsApp</a>
         
       </div>
@@ -126,7 +125,7 @@
   </section>
 </main>
 <footer class="s-foot"><p>Мебелькоff · Хабаровск</p><p>Демонстрационный сайт для согласования</p><p><a href="https://mebelkhb.ru/index.php/uslugi-redizajn/kukhnya-na-zakaz" rel="noopener">Материалы компании</a></p></footer>
-<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Рассчитать стоимость</a><a class="s-btn s-btn--ghost" href="tel:+79098200070">Позвонить</a></nav>
+<nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Рассчитать кухню</a><a class="s-btn s-btn--ghost" href="tel:+79098200070">Позвонить</a></nav>
 <script src="style.js" defer></script>
 <script>document.querySelector("[data-email-request]").addEventListener("click",function(){this.href="mailto:mebelkoff89@mail.ru?subject="+encodeURIComponent("Расчёт мебели")+"&body="+encodeURIComponent(document.querySelector("[data-s-bubble]").textContent.trim());});</script></body>
 </html>
